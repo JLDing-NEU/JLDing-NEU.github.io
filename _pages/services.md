@@ -5,13 +5,40 @@ permalink: /services/
 author_profile: true
 ---
 
-## Academic Activity
+## IEEE activities
++ Associate editor, IEEE Transactions on Evolutionary Computation (TEVC), 2024-present
++ Associate editor, IEEE Transactions on Emerging Topics in Computational Intelligence, 2024-present
++ Associate editor, IEEE Transactions on Circuits and Systems II: Express Briefs, 2021-2025
++ Guest Technical Editor, IEEE/ASME Transactions on Mechatronics, 2026-present
++ Guest editor of Special Issue, “Industrial Artificial Intelligence for Smart Manufacturing”, IEEE Transactions on Industrial Informatics, 2021
++ Workshop Chair, 2023 IEEE Symposium Series on Computational Intelligence, 2023
++ Committee Member, IEEE CIS Intelligent System Application Technical Committee (ISATC), 2020-present
++ Vice Chair, Task Force on ISATC Computational Intelligence for Industrial Process, 2022-present
++ Organizing Co-Chair, The 5th Annual IEEE International Conference on CYBER Technology in Automation, Control, and Intelligent Systems, June 8-12, 2015, Shenyang, China.
++ Plenary speech, 7th IEEE International Conference of Advanced Robotics & Mechatronics, 2022
++ Senior Member, IEEE, 2014.05-present
++ International Program Committee Co-Chair, International Conference on Industrial Artificial Intelligence, 2019-2023
++ International Program Committee Member, 2013 International Conference on Advanced Mechatronic Systems, 2013.
++ International Program Committee Co-Chai, the 11th World Congress on Intelligent Control and Automation, 2014
++ Program Committee Member, 2013 IEEE Symposium Series on Computational Intelligence, 2013
++ Technical Committee Member, the 15th IEEE Conference on Industrial Electronics and Applications, 2007
 
-+ Co-Editor-in-Chief, Control Engineering of China, 2018
-+ Associate editor, IEEE Transactions on Evolutionary Computation (TEVC), 2024
-+ Associate editor, Soft Computing, 2016
-+ Senior Member, IEEE, 2014.05-now
+
+## Non-IEEE activities
 + Councilor of Chinese Association of Automation (CAA), 2013.12-now.
++ Technical Committee Member, IFAC Mining, Mineral and Metal Processing Technical Committee, 2014-present
++ Technical Committee Member, IFAC IFAC Large Scale Complex Systems Technical Committee, 2014-present
++ International Program Committee Vice Chair. The 17th IFAC Symposium on Advanced Control of Chemical Processes, 2018
++ Program Committee Member. The IFAC Symposium on Control, Optimization and Automation in Mining, Mineral and Metal Processing, 2016-2023
++ Associate Editor, Soft Computing, 2016-2018
++ Guest Editor on Special Issue, “Data-driven Control, and Data-Based System Modelling, Monitoring, and Control”, IET Control Theory & Applications, 2016
++ Guest Editor on Special Issue, “Data-driven evolutionary optimization” Soft Computing, 2017
++ Guest Editor on Special Issue, “Metaheuristics for optimization of complex process engineering” Natural Computing, 2019
++ Guest Editor on Special Issue, “Bio-inspired learning for data analysis” Memetic Computing, 2017
++ Guest Editor on Special Issue, “Knowledge and data driven evolutionary multi-objective optimization” Memetic Computing, 2022
++ Deputy Editor-in-chief, Control Engineering of China, 2018-present
++ Executive Director of China Association of Automation, 2018-present
++ Deputy Director of the Process Control Technical Committee of the Chinese Society of Automation, 2018-present
 + Member and Secretary of Technical Committee of Process Control of CAA, 2012.4- 2018.12.
 + Member of National Organizing Committee of the 5th IFAC Workshop on Mining, Mineral and Metal Processing, Shanghai, China, 23-25 August, 2018
 + Chair of Program Committee of the 29th Chinese Process Control Conference, Shenyang, China, 27-29 July, 2018.
