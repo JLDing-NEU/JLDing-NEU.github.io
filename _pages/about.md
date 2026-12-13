@@ -8,7 +8,10 @@ redirect_from:
   - /about.html
 ---
 + Professor
-+ Associate Director of the State Key Laboratory of Synthetic Automation for Process Industries
++ Director of the State Key Laboratory of Synthetical Automation for Process Industries
++ Dean of the College of Future Technology
++ Executive Vice Dean of the School of Information Science and Engineering, Northeastern University
++ Executive Vice Dean of the School of Robotics Science and Engineering, Northeastern University
 + Email: jlding@mail.neu.edu.cn
 + Northeastern University, Shenyang, China
 
@@ -26,8 +29,12 @@ Education
 
 Work Experience
 ------
-+ 11/2022 – Present: Director of State Key Laboratory of Synthetic Automation for Process Industry, Northeastern University, Shenyang, China.
++ 11/2023 - Present: Dean of the College of Future Technology
++ 11/2023 - Present: Executive Vice Dean of the School of Information Science and Engineering, Northeastern University
++ 11/2023 - Present: Executive Vice Dean of the School of Robotics Science and Engineering, Northeastern University
++ 12/2022 – Present: Director of State Key Laboratory of Synthetical Automation for Process Industry, Northeastern University, Shenyang, China.
 + 04/2017 – Present: Cheung Kong Scholar Chair Professor of the Department of Education, Northeastern University, Shenyang, China
++ 11/2015 - 12/2022: Deputy Director of State Key Laboratory of Synthetical Automation for Process Industry, Northeastern University, Shenyang, China.
 + 11/2015 – 10/2022: Associate Director of State Key Laboratory of Synthetic Automation for Process Industry, Northeastern University, Shenyang, China
 + 07/2015 – 09/2015: Visiting Research Associate in the Department of Industrial and Manufacturing Systems Engineering, The University of Hong Kong
 + 10/2011 – 11/2015: Director Assistant of State Key Laboratory of Synthetic Automation for Process Industry, Northeastern University, Shenyang, China
