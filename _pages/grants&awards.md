@@ -4,7 +4,7 @@ permalink: /grants&awards/
 author_profile: true
 ---
 
-## Grants
+## Selected Grants
 + National Key Fundamental Research Program, “Integrated Optimization Software for Decision Making and Control of Mineral Processing Processes for Green Production with "Dual Carbon" Targets” (2022.11-2025.10, funding 20 million, reference no. 2022YFB3304700), PI
 + National Key Fundamental Research Program, “Multi-objective/multi-task collaboration intelligent workshop real-time regulation and operation optimization tool software and platform” (2019.5-2022.4, funding reference 3800 thousand, no. 2018YFB1701104), PI
 + National Nature Science Fund, “Intelligent Optimization and Regulation Mechanisms for Substance Transformation and Manufacturing Processes” (2020.01-2024.12, funding 16 million, reference no. 61988101), Co-I
@@ -20,10 +20,13 @@ author_profile: true
 + National High-Tech Research Program, “Multivariable predictive control and application of the complex metallurgy industry”, (2005-2007 funding: RMB 0.4 million, reference no. 2002AA412140)
 + Enterprise Project, “Optimization and control of the roasting process and grinding process of mineral processing plant of Jiuquan Iron & Steel Ltd.” (2003.9-2004.4, funding: 1.5 million)
 
-## Awards
+## Selected Awards
++ Stanford University Top 2% Scientists List (2022-2025)
++ Second Prize of the National Natural Science Award(the sole nominee in his field), 2025, "Intelligent optimization theory and methods for complex dynamic systems"
++ Technological Invention Award, 2025, First Grade, the Ministry of Education, China.
 + First Prize in Natural Science of Liaoning Province, 2023, “Theory and Method of Intelligent Optimization for Complex Dynamic Systems”
 + One Hundred Most Influential Domestic Academic Papers in China, 2022, “Dynamic multi-objective optimization algorithm based on reference point prediction”
-+ Best Paper Award of the 4th International Conference on Data-driven Optimization of Complex systems
++ Best Paper Award of the 4th International Conference on Data-driven Optimization of Complex Systems
 + Student Outstanding Paper Award of the 4th International Conference on Industrial Artificial Intelligence, 2022
 + Frontrunner 5000 Top Articles in Outstanding S&T Journals of China, 2021
 + ICCSS Lotfi A Zadeh Best Conference Paper in Practice Award, 2021
@@ -46,7 +49,7 @@ author_profile: true
 + Excellent Talents of Universities Liaoning Province, 2012
 + Teaching Awards by Zhaojin Corporation, Northeastern University, 2012
 
-## Chinese Patents
+## Selected Chinese Patents
 + Decision-making method of comprehensive alumina production indexes based on multi-scale deep convolutional network, US Patent US 11,487,962 B2, 	2022
 + Aluminum oxide production operation optimization system and method based on cloud-edge collaboration, US Patent App. 17/625,690, 2022
 + A Prediction Approach and System of Production Rate for Hematite Ore Beneficiation Process. Patent Application No. 201410492225.3
